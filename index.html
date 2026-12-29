@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d42e8">
+  <meta name="description" content="Podrabotka — задания для Catberis с наградой в CatCoins.">
+  <title>Podrabotka — задания Catberis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Podrabotka — главная"><span class="brand-mark">P</span><span>podra<span class="brand-accent">botka</span><small>CATBERIS TASKS</small></span></a>
+    <nav class="desktop-nav"><a class="nav-link active" href="#tasks">Задания</a><a class="nav-link" href="#how">Как это работает</a><a class="nav-link" href="#applications">Мои заявки <span id="nav-count" class="nav-count">0</span></a></nav>
+    <a class="header-cta" href="#tasks">Найти задание <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ПОДРАБОТКА ВО ВСЕЛЕННОЙ CATBERIS</div>
+        <h1>Твои навыки.<br><span>Твои CatCoins.</span></h1>
+        <p class="hero-text">Выполняй небольшие задания для Catberis, отправляй результат на проверку и получай награду от администратора.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#tasks">Смотреть задания <span>→</span></a><a class="text-btn" href="#how">Как всё устроено <span>↓</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>🐱</i><i>📦</i><i>⭐</i></div><span>Задания для сообщества Catberis</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="coin coin-back">C</div><div class="coin coin-front">C<span>+</span></div>
+        <div class="floating-card card-top"><span class="mini-icon">✦</span><div><b>Новое задание</b><small>Карточка товара</small></div><span class="card-arrow">↗</span></div>
+        <div class="floating-card card-bottom"><span class="check-icon">✓</span><div><b>Работа принята</b><small>Награда после проверки</small></div></div>
+        <div class="art-caption">WORK • CREATE • EARN</div>
+      </div>
+    </section>
+
+    <section class="stats-row" aria-label="Информация о заданиях">
+      <div><strong id="task-total">06</strong><span>примеров заданий</span></div><div><strong>CC</strong><span>виртуальная награда</span></div><div><strong>100%</strong><span>проверка администратором</span></div>
+    </section>
+
+    <section id="tasks" class="section tasks-section">
+      <div class="section-heading"><div><div class="eyebrow">ВЫБИРАЙ И ДЕЙСТВУЙ</div><h2>Доступные задания<span class="purple-dot">.</span></h2><p>Выбери то, что тебе по силам. Награда указана ориентировочно.</p></div><div class="task-tools"><label class="search-box"><span>⌕</span><input id="task-search" type="search" placeholder="Найти задание…"></label><select id="task-filter" aria-label="Фильтр заданий"><option value="all">Все категории</option><option value="design">Дизайн</option><option value="text">Тексты</option><option value="catalog">Каталог</option><option value="ideas">Идеи</option></select></div></div>
+      <div id="task-grid" class="task-grid"></div>
+      <div id="empty-state" class="empty-state" hidden>Ничего не найдено. Попробуй изменить запрос.</div>
+    </section>
+
+    <section id="how" class="how-section">
+      <div class="how-heading"><div class="eyebrow light-eyebrow">ВСЁ ПРОСТО</div><h2>От задания<br>до награды — <span>3 шага.</span></h2></div>
+      <div class="steps">
+        <article class="step"><div class="step-number">01</div><div class="step-icon">🧩</div><h3>Выбери задание</h3><p>Открой карточку, внимательно прочитай условия и оцени свои силы.</p></article>
+        <article class="step"><div class="step-number">02</div><div class="step-icon">📨</div><h3>Отправь результат</h3><p>Заполни форму и добавь ссылку или описание готовой работы.</p></article>
+        <article class="step"><div class="step-number">03</div><div class="step-icon">🪙</div><h3>Получи CatCoins</h3><p>Администратор проверит результат и вручную начислит награду в Catberis.</p></article>
+      </div>
+    </section>
+
+    <section id="applications" class="section applications-section">
+      <div class="section-heading"><div><div class="eyebrow">ТВОЯ АКТИВНОСТЬ</div><h2>Мои заявки<span class="purple-dot">.</span></h2><p>Заявки, сохранённые в этом браузере на этом устройстве.</p></div><span class="application-total" id="application-total">0 заявок</span></div>
+      <div id="application-list" class="application-list"></div>
+    </section>
+
+    <section class="notice"><div class="notice-icon">ⓘ</div><div><b>Важно знать</b><p>Podrabotka — витрина заданий. Отправленные здесь заявки сохраняются только в браузере и автоматически не приходят администратору. После отправки скопируй текст заявки и передай его администратору удобным способом. CatCoins начисляются вручную в Catberis после проверки.</p></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">P</span><span>podra<span class="brand-accent">botka</span><small>CATBERIS TASKS</small></span></a><span>Неофициальный проект сообщества Catberis</span><a href="#tasks">К заданиям ↑</a></footer>
+
+  <div class="modal-backdrop" id="task-modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть">×</button>
+      <div class="modal-tag" id="modal-category">ЗАДАНИЕ</div><div class="modal-icon" id="modal-icon">✦</div>
+      <h2 id="modal-title">Название задания</h2><p class="modal-description" id="modal-description"></p>
+      <div class="reward-panel"><span>Ориентировочная награда</span><strong id="modal-reward">+0 CC</strong></div>
+      <h3>Что нужно сделать</h3><ul id="modal-requirements"></ul>
+      <form id="application-form">
+        <label for="app-name">Твой ник в Catberis</label><input id="app-name" name="name" maxlength="32" placeholder="Например, CatPlayer" required>
+        <label for="app-result">Ссылка на результат или описание</label><textarea id="app-result" name="result" rows="3" maxlength="1000" placeholder="Опиши, что сделал, и добавь ссылку, если она есть…" required></textarea>
+        <button class="primary-btn submit-btn" type="submit">Сохранить заявку <span>→</span></button>
+        <p class="form-hint">Заявка сохранится в этом браузере. После сохранения можно скопировать её для отправки администратору.</p>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
